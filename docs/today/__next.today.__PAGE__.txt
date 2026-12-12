@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:"/_next/static/chunks/222j0t7rl63f9.js"
+c:I[22016,["$2","$b"],""]
+d:I[5014,["$2","$b"],"default"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/0c540lz-l_t98.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"children":[["$","header",null,{"className":"nav","children":["$","div",null,{"className":"container nav-inner","children":[["$","$Lc",null,{"href":"/","className":"brand","children":[["$","span",null,{"className":"brand-mark","children":"命"}],["$","span",null,{"children":"SAJUON"}]]}],["$","$Lc",null,{"href":"/","className":"btn btn-ghost","children":[["$","$Ld",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":15}]," 홈으로"]}]]}]}],["$","div",null,{"className":"page-head","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"eyebrow","children":"TODAY'S FORTUNE"}],["$","h1",null,{"children":"오늘의 운세"}]]}]}],["$","section",null,{"className":"container section","children":["$","div",null,{"className":"card","style":{"padding":36,"maxWidth":760},"children":[["$","span",null,{"className":"today-chip","children":[["$","$Ld",null,{"icon":{"name":"sun","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"4","key":"4exip2"}],["path",{"d":"M12 2v2","key":"tus03m"}],["path",{"d":"M12 20v2","key":"1lh1kg"}],["path",{"d":"m4.93 4.93 1.41 1.41","key":"149t6j"}],["path",{"d":"m17.66 17.66 1.41 1.41","key":"ptbguv"}],["path",{"d":"M2 12h2","key":"1t8f8n"}],["path",{"d":"M20 12h2","key":"1q8mjw"}],["path",{"d":"m6.34 17.66-1.41 1.41","key":"1m8zz5"}],["path",{"d":"m19.07 4.93-1.41 1.41","key":"1shlcs"}]]},"size":13}]," 2026년 12월 12일"]}],["$","h2",null,{"className":"serif","style":{"fontSize":34},"children":"흐름을 정리하기 좋은 날"}],["$","p",null,{"className":"muted","style":{"lineHeight":1.9},"children":"오늘은 새로운 관계나 계획을 서두르기보다 현재의 선택과 자원을 점검하기 좋은 시기입니다. 오후에는 대화와 협업이 유리하며, 밤에는 휴식과 기록을 권합니다. 이는 일반적인 운세 안내이며 개인 사주와 반드시 일치하지 않습니다."}]]}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/222j0t7rl63f9.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$6"}}]]
+7:[["children",{"s":"today","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0c540lz-l_t98.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#101014"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"사주온 — 당신의 운명에는 이유가 있습니다"}],["$","meta","1",{"name":"description","content":"타고난 기운과 앞으로의 흐름을 깊이 있게 읽는 프리미엄 사주 분석"}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","3",{"property":"og:title","content":"사주온 | SAJUON"}],["$","meta","4",{"property":"og:description","content":"당신의 운명에는 이유가 있습니다."}],["$","meta","5",{"property":"og:locale","content":"ko_KR"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"사주온 | SAJUON"}],["$","meta","9",{"name":"twitter:description","content":"당신의 운명에는 이유가 있습니다."}],["$","link","10",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","11",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$6"}},"u":"$@18","b":"s84K_bEKjJdxbr8KnhamS"}
+10:null
+6:300
+18:true
+6:C
+8:"$undefined"
+5:"$undefined"
+17:"$undefined"
+11:"$undefined"

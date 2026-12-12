@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://sajuon.example.com</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/analysis</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/compatibility</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/today</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/login</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/mypage</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+<url>
+<loc>https://sajuon.example.com/support</loc>
+<lastmod>2026-12-12T12:07:39.035Z</lastmod>
+</url>
+</urlset>
