@@ -10,10 +10,14 @@ export default function CheckoutPage(){
  const [order,setOrder]=useState("");
  const pay=async()=>{
   const no=`SJ-${Date.now().toString().slice(-8)}`;
-  const response=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({productId:1,method,payerName:"테스트 입금자"})});
-  const data=await response.json();
-  setOrder(data.orderNo||no);
-  if(method==="bank") localStorage.setItem("sajuon-bank-order",data.orderNo||no);
+  let orderNo=no;
+  try {
+   const response=await fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({productId:1,method,payerName:"테스트 입금자"})});
+   const data=await response.json();
+   orderNo=data.orderNo||no;
+  } catch {}
+  setOrder(orderNo);
+  if(method==="bank") localStorage.setItem("sajuon-bank-order",orderNo);
   else localStorage.setItem("sajuon-payment-status","test_paid");
   setDone(true);
  };

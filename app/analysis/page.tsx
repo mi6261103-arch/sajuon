@@ -11,7 +11,9 @@ export default function AnalysisPage() {
 
   const submit = async () => {
     localStorage.setItem("sajuon-last-input", JSON.stringify(form));
-    await fetch("/api/saju",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(form)});
+    try {
+      await fetch("/api/saju",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(form)});
+    } catch {}
     window.location.href = "/analysis/result";
   };
 
