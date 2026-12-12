@@ -1,0 +1,10 @@
+{
+  "name": "사주온 SAJUON",
+  "short_name": "사주온",
+  "description": "AI 프리미엄 사주 분석",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "icons": []
+}
